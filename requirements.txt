@@ -1,0 +1,13 @@
+nuscenes-devkit>=1.2.0
+pyquaternion>=0.9.5
+cachetools
+simplejson
+fire
+descartes
+torch>=2.0.0
+numpy<2.0.0
+matplotlib>=3.6.0
+scikit-learn
+scipy
+tqdm
+requests
