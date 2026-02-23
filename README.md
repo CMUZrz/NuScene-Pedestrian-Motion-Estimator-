@@ -138,7 +138,7 @@ python download_data.py \
 
 This logs in to the NuScenes portal, downloads `v1.0-mini.tgz` (~4 GB), and extracts it under `./nuscenes_data/v1.0-mini/`.
 
-> ⚠️ **Never hard-code credentials.** Pass them at runtime as shown above.
+>  **Never hard-code credentials.** Pass them at runtime as shown above.
 
 ### 2. Train
 
